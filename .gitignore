@@ -1,0 +1,53 @@
+# Java e Maven
+target/
+*.class
+*.log
+
+# Front-end
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+
+# IDEs e editores
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.iml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Banco de dados e backups
+*.sql.gz
+*.dump
+*.bak
+backups/
+postgres_data/
+
+# Dados sensíveis e documentos municipais
+dados-reais/
+documentos-internos/
+uploads/
+relatorios-reais/
+planilhas-reais/
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
+~$*
